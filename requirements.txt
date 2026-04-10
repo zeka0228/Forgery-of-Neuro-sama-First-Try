@@ -1,0 +1,23 @@
+# LLM
+ollama>=0.4.0
+httpx>=0.27.0
+
+# LLM API fallback
+anthropic>=0.40.0
+
+# TTS
+edge-tts>=6.1.0
+
+# Actions
+google-auth>=2.29.0
+google-auth-oauthlib>=1.2.0
+google-api-python-client>=2.130.0
+
+# Web UI
+gradio>=4.40.0
+
+# Config & Utilities
+python-dotenv>=1.0.0
+pydantic>=2.7.0
+pydantic-settings>=2.3.0
+psutil>=5.9.0
