@@ -11,7 +11,7 @@ class Settings(BaseSettings):
 
     # Ollama
     ollama_host: str = "http://localhost:11434"
-    ollama_model: str = "gemma4:26b-a4b"
+    ollama_model: str = "gemma4:e4b"
 
     # TTS
     tts_voice: str = "ko-KR-SunHiNeural"
